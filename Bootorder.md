@@ -3,8 +3,8 @@ To get boot devices, use cbmem, part of coreboot project.
 Compile and install:
 
 ```
-cd util/cbmem
-make -j8
+cd coreboot/util/cbmem
+make
 sudo make install
 ```
 
