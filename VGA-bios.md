@@ -22,4 +22,4 @@ open the original bios rom with UEFITool
 
 search for text "VGA Compatible BIOS" (uncheck unicode) - File -> Search (This will highlight the raw section)
 
-right click highlighted raw section and select Extract Body.... Save the extracted file. This is your extracted vga bios - 'vga_bios.img'
+right click highlighted raw section and select Extract Body.... Save the extracted file as vga_bios.img.
