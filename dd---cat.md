@@ -11,5 +11,5 @@ to split 12mb bios rom (original or coreboot):
 ```
 dd if=bios.rom of=8mb.rom bs=1M count=8
 
-dd if=12mb.rom of=4mb.rom bs=1M skip=8
+dd if=bios.rom of=4mb.rom bs=1M skip=8
 ```
